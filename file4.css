@@ -1,0 +1,28 @@
+h1{
+    color:brown;
+}
+body {
+  background-color:bisque;
+}
+p {
+  color: rgb(34, 0, 255);
+}
+table {
+    border-style: dashed;
+}
+table {
+  border-style: dashed;
+  border-color: red;
+}
+ul{
+  color: blueviolet;
+}
+h2{
+  color: rgb(255, 0, 221);
+}
+th{
+  color: brown;
+}
+footer{
+  color: black;
+}
